@@ -84,7 +84,7 @@ for zh in [False,True]:
     '- [A-MEM system](https://github.com/agiresearch/A-mem) · [A-MEM paper experiments](https://github.com/WujiangXu/A-mem). '+('系统库和论文实验仓库分开。' if zh else 'The library and paper experiments are separate repositories.')+'\n'+
     '- [Hindsight](https://github.com/vectorize-io/hindsight). '+('当前项目入口，复现需要固定版本。' if zh else 'Current project repository; reproduction requires a pinned version.')+'\n'+
     '- [EverOS](https://github.com/EverMind-AI/EverOS). '+('论文的 EverMemOS 仓库链接目前跳转至此；不把当前代码默认视为论文版本。' if zh else 'The paper-linked EverMemOS repository now redirects here; current HEAD is not a pinned paper implementation.'),
-    ('## 近期观察' if zh else '## Watchlist'),('新作、配置级比较与指标待核条目，保留在观察区。' if zh else 'Recent work, configuration-level comparisons, and results needing further protocol checks.'),table('methods',[6,9,10,11],zh)]
+    ('## 近期观察' if zh else '## Watchlist'),('新作、配置级比较与指标待核条目，保留在观察区。' if zh else 'Recent work, configuration-level comparisons, and results needing further protocol checks.'),table('methods',[6,9,10,11,12],zh)]
     if zh:
         parts += ['## 评测与结果',
         '**起步组合：LongMemEval-S + PersonaMem-v2 + Mem2ActBench。** 分别衡量事实、个性化和工具参数；这是本清单的选型建议，不合成为统一总分。',
