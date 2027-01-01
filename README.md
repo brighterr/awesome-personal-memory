@@ -152,6 +152,7 @@ Recent work, configuration-level comparisons, and results needing further protoc
 | **AgentMemRec / FlexA-Mem** | AgentMemRec: memory selection as recommendation. FlexA-Mem: budget-adaptive history recovery. | [Source](https://arxiv.org/abs/2610.34673) · [2](https://arxiv.org/abs/2610.33274) · [Evidence](docs/methods.md#10-agentmemrec--flexa-mem) |
 | **PersonaMem-v3 agentic search configurations** | Cross-platform search evaluated as model plus harness configurations, not an isolated memory module. | [Source](https://arxiv.org/html/2608.21381v1) · [Evidence](docs/methods.md#11-personamem-v3-agentic-search-configurations) |
 | **Supermemory** | Retrieval and memory organization; the cited 97% figure is labelled Recall@20, not QA accuracy. | [Source](https://supermemory.ai/research/) · [Evidence](docs/methods.md#12-supermemory) |
+| **MixUA** | Scopes each extracted lesson to a user-agent pair, user, agent or everyone; covers preferences, user separation and privacy probes. | [Source](https://arxiv.org/abs/2611.10439) · [Evidence](docs/methods.md#13-mixua) |
 
 ## Evaluation and Results
 

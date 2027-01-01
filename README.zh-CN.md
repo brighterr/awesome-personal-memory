@@ -152,6 +152,7 @@
 | **AgentMemRec / FlexA-Mem** | 前者把选记忆视为推荐排序；后者以不可变历史和预算自适应时间线恢复细节。 | [原文](https://arxiv.org/abs/2610.34673) · [2](https://arxiv.org/abs/2610.33274) · [评测详情](docs/methods.md#10-agentmemrec--flexa-mem) |
 | **PersonaMem-v3 agentic search configurations** | Agent 使用工具在多平台历史中搜索与组合证据。 | [原文](https://arxiv.org/html/2608.21381v1) · [评测详情](docs/methods.md#11-personamem-v3-agentic-search-configurations) |
 | **Supermemory** | 聚合式检索与记忆组织。 | [原文](https://supermemory.ai/research/) · [评测详情](docs/methods.md#12-supermemory) |
+| **MixUA** | 从各用户与各智能体的独立轨迹中提炼经验，按对谁有益、可以披露什么，写入用户-智能体、用户、智能体或全局作用域。 | [原文](https://arxiv.org/abs/2611.10439) · [评测详情](docs/methods.md#13-mixua) |
 
 ## 评测与结果
 

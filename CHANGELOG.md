@@ -1,5 +1,9 @@
 # Change log
 
+## 2027-01-01 — MixUA
+
+- Added MixUA (arXiv:2611.10439) to the watchlist, with an author-reported evidence card.
+
 ## 2026-10-28 — Awesome-LLM layout
 
 - Selected Awesome-LLM as the sole primary layout reference.
